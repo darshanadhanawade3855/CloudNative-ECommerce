@@ -1,0 +1,27 @@
+2026-07-03 05:43:58.732: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 06:07:52.786: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 06:26:48.188: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 06:27:23.422: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 06:27:37.271: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 06:28:19.221: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 06:32:21.605: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 06:34:34.072: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 06:34:42.160: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 06:42:43.444: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 06:43:11.829: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 12:27:54.672: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 12:41:16.284: [INFO] OnDoneLoading sync enabled: 0
+2026-07-03 16:45:58.433: [INFO] OnDoneLoading sync enabled: 0
+2026-07-08 10:14:55.171: [INFO] OnDoneLoading sync enabled: 0
+2026-07-09 06:44:10.113: [INFO] OnDoneLoading sync enabled: 0
+2026-07-10 14:18:13.712: [INFO] OnDoneLoading sync enabled: 0
+2026-08-13 16:48:03.348: [INFO] CurrentProfilePath: D:\CloudNative-ECommerce\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-08-13 16:48:03.348: [INFO] Profiles total count: 1
+2026-08-13 16:48:03.348: [INFO] Profile: name=Profile 1 path=D:\CloudNative-ECommerce\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-07-03T05:51:17.610Z
+2026-08-13 16:48:03.348: [INFO] LastUsedProfileDir: D:\CloudNative-ECommerce\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-08-13 16:48:03.348: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\CloudNative-ECommerce\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-07-03T05:51:17.610Z
+2026-08-13 16:48:03.348: [INFO] OnDoneLoading sync enabled: 0
+2026-08-13 16:48:03.348: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-08-13 16:48:03.348: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-08-13 16:48:03.348: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-08-14 18:48:56.310: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

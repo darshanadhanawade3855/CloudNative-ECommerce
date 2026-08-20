@@ -1,0 +1,10 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    background-color: #FFF8FA;
+    color: #29232A;
+    font-family: 'Poppins', sans-serif;
+  }
